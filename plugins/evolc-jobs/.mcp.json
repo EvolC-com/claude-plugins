@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "evolc-jobs": {
+      "type": "http",
+      "url": "https://jobs.evolc.com/mcp"
+    }
+  }
+}

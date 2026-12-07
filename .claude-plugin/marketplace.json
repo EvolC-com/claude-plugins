@@ -1,0 +1,42 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "evolc",
+  "description": "Evolc plugins: companies and their recent changes, and open jobs matched to your CV.",
+  "owner": {
+    "name": "Evolc",
+    "email": "hi@evolc.com",
+    "url": "https://evolc.com"
+  },
+  "plugins": [
+    {
+      "name": "evolc-signals",
+      "source": "./plugins/evolc-signals",
+      "displayName": "Evolc Companies",
+      "description": "Search companies in Europe and the Americas and see what changed, with links to the original evidence.",
+      "version": "1.2.0",
+      "category": "productivity",
+      "tags": [
+        "sales",
+        "account research",
+        "prospecting",
+        "company search",
+        "hiring"
+      ]
+    },
+    {
+      "name": "evolc-jobs",
+      "source": "./plugins/evolc-jobs",
+      "displayName": "Evolc Jobs",
+      "description": "Search open jobs at European and American companies, and get jobs matched to your own CV.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "tags": [
+        "jobs",
+        "job search",
+        "career",
+        "CV",
+        "resume"
+      ]
+    }
+  ]
+}

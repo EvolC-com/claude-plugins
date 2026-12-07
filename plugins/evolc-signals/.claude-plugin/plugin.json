@@ -1,0 +1,21 @@
+{
+  "name": "evolc-signals",
+  "displayName": "Evolc Companies",
+  "version": "1.2.0",
+  "description": "Search companies in Europe and the Americas and see what changed, with links to the original evidence.",
+  "author": {
+    "name": "Evolc",
+    "email": "hi@evolc.com",
+    "url": "https://evolc.com"
+  },
+  "homepage": "https://companies.evolc.com/api",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://companies.evolc.com/privacy",
+  "keywords": [
+    "sales",
+    "account research",
+    "prospecting",
+    "company search",
+    "hiring"
+  ]
+}

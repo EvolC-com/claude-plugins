@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "evolc-signals": {
+      "type": "http",
+      "url": "https://companies.evolc.com/mcp"
+    }
+  }
+}
